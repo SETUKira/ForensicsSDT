@@ -1,12 +1,12 @@
-import Output.DirectoryFormatter
-import Serializer.JsonSerializer
+import output.DirectoryFormatter
+import serializer.JsonSerializer
 import com.google.gson.JsonObject
 import java.io.IOException
 import java.nio.file.Files
 import java.nio.file.Path
 import java.util.Scanner
 
-class Main {
+
     val sc = Scanner(System.`in`)
     val dirForm = DirectoryFormatter()
 
@@ -76,7 +76,7 @@ class Main {
 
     @Throws(IOException::class)
     fun initDataScrape() {
-        println("Enter Path: ") // /Users/setu20117306/Desktop/testicals
+        println("Enter Path: ") // /Users/setu20117306/Desktop/test
         val path = sc.nextLine()
         FileReader.readTextFiles(path)
     }
@@ -125,4 +125,3 @@ class Main {
             println("----------------------------------------")
         }
     }
-}

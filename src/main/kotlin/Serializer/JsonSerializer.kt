@@ -1,4 +1,0 @@
-package Serializer
-
-class JsonSerializer {
-}
