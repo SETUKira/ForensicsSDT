@@ -14,7 +14,10 @@ dependencies {
     implementation("com.google.code.gson:gson:2.13.2")
     implementation("org.apache.pdfbox:pdfbox:3.0.8")
     implementation("org.apache.poi:poi-ooxml:5.5.1")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.20.1")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.21.8")
+    testImplementation(kotlin("test-junit5"))
+    testImplementation("org.junit.jupiter:junit-jupiter:5.12.2")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 kotlin {
